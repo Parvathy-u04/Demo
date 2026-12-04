@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>FASHION HUB!!!!!</title>
+    <title>DRESS HUB!!!</title>
 
     <style>
         body {
@@ -117,7 +117,7 @@
 <div class="container">
 
     <nav>
-        <h1>FASHION HUB</h1>
+        <h1>DRESS HUB</h1>
 
         <div>
             <a href="#" class="active">Home</a>
