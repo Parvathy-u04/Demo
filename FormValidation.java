@@ -19,7 +19,7 @@ public class FormValidation {
 		email.sendKeys("abc345@gmail.com");
 		Thread.sleep(2000);
 		WebElement age=driver.findElement(By.xpath("//input[@id='age']"));
-		age.sendKeys("22");
+		age.sendKeys("20");
 		Thread.sleep(2000);
 		WebElement pw=driver.findElement(By.xpath("//input[@id='password']"));
 		pw.sendKeys("abcd3456");
